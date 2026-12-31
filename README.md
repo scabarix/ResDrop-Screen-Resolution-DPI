@@ -30,7 +30,7 @@ Get the newest APK from the [Releases page](https://github.com/scabarix/ResDrop-
 
 Every release carries two signatures:
 
-- **APK signature** from the release keystore. `apksigner verify --print-certs ResDrop-1.3-release.apk` shows the certificate SHA-256: `e77692c724011243fe849027ef062e7786ae0a70b8d3c6dab5cf4d4dff69623e`. This is the same key as ApkDrop releases, so both apps share one signer.
+- **APK signature** from the release keystore. `apksigner verify --print-certs ResDrop-1.4-release.apk` shows the certificate SHA-256: `e77692c724011243fe849027ef062e7786ae0a70b8d3c6dab5cf4d4dff69623e`. This is the same key as ApkDrop releases, so both apps share one signer.
 - **GPG signature** as a detached file `ResDrop-<version>-release.apk.asc` next to the APK.
 
 GPG key fingerprint: `B7D38AAF728315B758BF43ABD7099D03BDA3203D` (`ApkDrop releases <niko@localhost>`). The public key is in the release as `apkdrop-signing-key.asc`.
@@ -39,7 +39,7 @@ Check a download:
 
 ```bash
 gpg --import apkdrop-signing-key.asc
-gpg --verify ResDrop-1.3-release.apk.asc ResDrop-1.3-release.apk
+gpg --verify ResDrop-1.4-release.apk.asc ResDrop-1.4-release.apk
 ```
 
 A good result says `Good signature from "ApkDrop releases <niko@localhost>"`.
